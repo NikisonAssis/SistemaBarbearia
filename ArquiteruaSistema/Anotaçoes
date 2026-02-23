@@ -1,0 +1,7 @@
+Sistema barbearia deve conter as seguintes funcionalidades: 
+- Cadastro de clientes e barbeiro.
+- login e autenticação.
+- um crud para clientes , serviços, horaioss e funcinarios cadastrados
+- agendamentode horario para clientes
+- administração de  horarios ex: o barbeiro pode inserir os horarios disponiveis e os clientes podem reserva aquele horaio.
+- catalago com serviços disponiveis e preços.
